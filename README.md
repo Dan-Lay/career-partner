@@ -1,6 +1,10 @@
 # career-partner
 
-**A critical career partner skill for Claude that turns the job postings you analyze into your study plan.**
+**A critical career partner skill for AI assistants that turns the job postings you analyze into your study plan.**
+
+It follows the open Agent Skills format, so it works with any assistant that reads skills (Claude, Codex, ChatGPT, Gemini CLI, Antigravity and others).
+
+> ⚠️ **Tested only with Claude** (Claude.ai, Claude Desktop and Claude Code). It should work elsewhere, but it has not been tested there yet. Feedback and issues are welcome.
 
 🇧🇷 [Leia em português](README.pt-BR.md)
 
@@ -30,7 +34,7 @@ The skill is written in English but **works in any language**: it replies in the
 
 ## Install
 
-career-partner follows the open [Agent Skills](https://agentskills.io) format (a folder with `SKILL.md`), so the same folder works in every tool below. It needs **web search** enabled (job postings, salaries, exchange rates, taxes and cost of living change often).
+career-partner follows the open Agent Skills format (a folder with `SKILL.md`), so the same folder works in every tool below. It needs **web search** enabled (job postings, salaries, exchange rates, taxes and cost of living change often).
 
 ### Fastest: GitHub CLI (any agent)
 

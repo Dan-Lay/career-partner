@@ -1,6 +1,10 @@
 # career-partner
 
-**Skill para Claude que funciona como parceiro crítico de carreira e transforma as vagas que você analisa no seu plano de estudos.**
+**Skill para assistentes de IA que funciona como parceiro crítico de carreira e transforma as vagas que você analisa no seu plano de estudos.**
+
+Segue o formato aberto Agent Skills, então funciona em qualquer assistente que leia skills (Claude, Codex, ChatGPT, Gemini CLI, Antigravity e outros).
+
+> ⚠️ **Testada somente no Claude** (Claude.ai, Claude Desktop e Claude Code). Deve funcionar nos demais, mas ainda não foi testada neles. Feedback e issues são bem-vindos.
 
 🇺🇸 [Read in English](README.md)
 
@@ -30,7 +34,7 @@ A skill é escrita em inglês, mas **funciona em qualquer idioma**: responde na 
 
 ## Instalação
 
-A career-partner segue o formato aberto [Agent Skills](https://agentskills.io) (uma pasta com `SKILL.md`), então a mesma pasta funciona em todas as ferramentas abaixo. Precisa de **busca web** habilitada.
+A career-partner segue o formato aberto Agent Skills (uma pasta com `SKILL.md`), então a mesma pasta funciona em todas as ferramentas abaixo. Precisa de **busca web** habilitada.
 
 ### Mais rápido: GitHub CLI (qualquer agente)
 
