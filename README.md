@@ -4,7 +4,7 @@
 
 🇧🇷 [Leia em português](README.pt-BR.md)
 
-![How career-partner works](docs/career-partner-architecture.png)
+![How career-partner works](docs/career-partner-architecture.gif)
 
 > Interactive version: open [`docs/career-partner-architecture.html`](docs/career-partner-architecture.html) in a browser.
 
@@ -98,7 +98,7 @@ career-partner/
 │   ├── cost-of-living.md
 │   └── study-evidence.md
 └── assets/                  templates copied into career/
-docs/                        architecture diagram (PNG, HTML, Archify spec)
+docs/                        architecture diagram (GIF, PNG, HTML, Archify spec)
 ```
 
 ## Limitations

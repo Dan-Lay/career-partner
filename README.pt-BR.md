@@ -4,7 +4,7 @@
 
 🇺🇸 [Read in English](README.md)
 
-![Como a career-partner funciona](docs/career-partner-architecture.png)
+![Como a career-partner funciona](docs/career-partner-architecture.gif)
 
 > Versão interativa: abra [`docs/career-partner-architecture.html`](docs/career-partner-architecture.html) no navegador.
 
