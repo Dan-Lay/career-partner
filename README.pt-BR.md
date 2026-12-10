@@ -67,7 +67,19 @@ Baixe `career-partner.zip` em [Releases](../../releases).
 - **Claude.ai e Claude Desktop:** Configurações > Capacidades > Skills > Enviar skill, e escolha o zip. A execução de código precisa estar ligada.
 - **ChatGPT:** skills estão em beta nos planos Business, Enterprise e Edu, e o dono do workspace precisa ativá-las. Envie o zip pela página de Skills. Veja [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
-Depois de instalar, abra uma conversa nova e diga "Quero planejar minha mudança de emprego" ou cole uma vaga.
+Depois de instalar, abra uma conversa nova (ou reinicie a CLI) para a skill ser carregada.
+
+## Como ativar
+
+Não precisa de comando: a skill **ativa sozinha** quando você fala em mudar de emprego, cola uma vaga, pergunta sobre oferta ou salário numa cidade, pergunta o que estudar ou diz que terminou um curso.
+
+Para chamar explicitamente:
+
+| Ferramenta | Como |
+|---|---|
+| Claude Code | `/career-partner` |
+| Codex CLI | `$career-partner` |
+| Claude.ai, Claude Desktop, ChatGPT, Gemini CLI, Antigravity | Peça pelo nome: "Use a skill career-partner para analisar esta vaga: [link]" |
 
 ## Como começar
 
