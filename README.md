@@ -77,9 +77,9 @@ To call it explicitly:
 
 | Tool | How |
 |---|---|
-| Claude Code | `/career-partner` |
+| Claude Code, Claude.ai, Claude Desktop | `/career-partner` |
 | Codex CLI | `$career-partner` |
-| Claude.ai, Claude Desktop, ChatGPT, Gemini CLI, Antigravity | Ask by name: "Use the career-partner skill to analyze this job: [link]" |
+| ChatGPT, Gemini CLI, Antigravity | Ask by name: "Use the career-partner skill to analyze this job: [link]" |
 
 ## Getting started
 

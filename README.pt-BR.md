@@ -77,9 +77,9 @@ Para chamar explicitamente:
 
 | Ferramenta | Como |
 |---|---|
-| Claude Code | `/career-partner` |
+| Claude Code, Claude.ai, Claude Desktop | `/career-partner` |
 | Codex CLI | `$career-partner` |
-| Claude.ai, Claude Desktop, ChatGPT, Gemini CLI, Antigravity | Peça pelo nome: "Use a skill career-partner para analisar esta vaga: [link]" |
+| ChatGPT, Gemini CLI, Antigravity | Peça pelo nome: "Use a skill career-partner para analisar esta vaga: [link]" |
 
 ## Como começar
 
