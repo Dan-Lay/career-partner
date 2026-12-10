@@ -30,11 +30,44 @@ The skill is written in English but **works in any language**: it replies in the
 
 ## Install
 
-**Claude.ai:** download `career-partner.zip` from [Releases](../../releases) (or zip the `career-partner/` folder) and upload it in Settings > Capabilities > Skills.
+career-partner follows the open [Agent Skills](https://agentskills.io) format (a folder with `SKILL.md`), so the same folder works in every tool below. It needs **web search** enabled (job postings, salaries, exchange rates, taxes and cost of living change often).
 
-**Claude Code:** copy the `career-partner/` folder to `~/.claude/skills/`.
+### Fastest: GitHub CLI (any agent)
 
-Requires web search (job postings, salaries, exchange rates, taxes and cost of living change often).
+With [GitHub CLI](https://cli.github.com) installed, one command per tool:
+
+```bash
+gh skill install Dan-Lay/career-partner career-partner --agent claude-code --scope user
+gh skill install Dan-Lay/career-partner career-partner --agent codex       --scope user
+gh skill install Dan-Lay/career-partner career-partner --agent gemini-cli  --scope user
+gh skill install Dan-Lay/career-partner career-partner --agent antigravity --scope user
+```
+
+### Manual install (copy the folder)
+
+First get the files:
+
+```bash
+git clone --depth 1 https://github.com/Dan-Lay/career-partner.git /tmp/career-partner
+```
+
+| Tool | Command (macOS / Linux) | Skill folder |
+|---|---|---|
+| **Claude Code** | `mkdir -p ~/.claude/skills && cp -r /tmp/career-partner/career-partner ~/.claude/skills/` | `~/.claude/skills/` (or `.claude/skills/` in a project) |
+| **Codex CLI** (OpenAI) | `mkdir -p ~/.agents/skills && cp -r /tmp/career-partner/career-partner ~/.agents/skills/` | `~/.agents/skills/` (or `.agents/skills/` in a repo) |
+| **Gemini CLI** | `mkdir -p ~/.gemini/skills && cp -r /tmp/career-partner/career-partner ~/.gemini/skills/` | `~/.gemini/skills/` or `~/.agents/skills/` |
+| **Antigravity** (Google) | `mkdir -p ~/.gemini/config/skills && cp -r /tmp/career-partner/career-partner ~/.gemini/config/skills/` | `~/.gemini/config/skills/` (or `.agents/skills/` in a workspace) |
+
+On Windows (PowerShell), replace `~` with `$HOME` and use `Copy-Item -Recurse`.
+
+### Chat apps (upload the zip)
+
+Download `career-partner.zip` from [Releases](../../releases).
+
+- **Claude.ai and Claude Desktop:** Settings > Capabilities > Skills > Upload skill, and select the zip. Code execution must be on.
+- **ChatGPT:** skills are in beta on Business, Enterprise and Edu workspaces, and a workspace owner must turn them on. Upload the zip from the Skills page. See [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+
+After installing, start a new conversation and say "I want to plan my job change" or paste a job posting.
 
 ## Getting started
 
