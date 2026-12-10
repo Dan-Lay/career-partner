@@ -91,6 +91,22 @@ In a new conversation: "I want to plan my job change", or just paste a job posti
 
 Your data lives in a `career/` folder created on first use (profile, jobs, competencies, plan, evidence). That folder is yours and is not part of this repository.
 
+## Example output
+
+What does the skill deliver? See [`examples/`](examples/README.md): the full `career/` folder for a **fictional** person after three weeks of use. All data is simulated.
+
+It contains a profile, two job analyses, a cost-of-living map, the tracker, competencies, the study plan and the evidence log. It also shows the loop: two jobs asked for dbt, the person built a dbt project, and one job moved from *selective P2* to **apply now P1**.
+
+| File | What you get |
+|---|---|
+| [`profile.md`](examples/career/profile.md) | goal, tracks, current pay, markets, evidence |
+| [`analyses/…northwind…`](examples/career/analyses/2026-11-24_northwind_analytics-engineer.md) | verdict, requirements with fit, score per track, readiness, pay vs city, gaps, recruiter questions |
+| [`market/cost_of_living_amsterdam-netherlands.md`](examples/career/market/cost_of_living_amsterdam-netherlands.md) | lean/high monthly spend, minimum and comfortable gross and net |
+| [`competencies.csv`](examples/career/competencies.csv) | what the jobs ask for, added up across all jobs |
+| [`study_plan.md`](examples/career/study_plan.md) | modules born from the gaps, each with an artifact |
+| [`evidence.md`](examples/career/evidence.md) | concept × practice × public link |
+| [`job_tracker.csv`](examples/career/job_tracker.csv) | one row per job |
+
 ## Structure
 
 ```
@@ -103,6 +119,7 @@ career-partner/
 │   └── study-evidence.md
 └── assets/                  templates copied into career/
 docs/                        architecture diagram (GIF, PNG, HTML, Archify spec)
+examples/                    simulated example of a full career/ folder
 ```
 
 ## Limitations

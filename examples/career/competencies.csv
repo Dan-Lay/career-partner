@@ -1,0 +1,14 @@
+competency_id,competency,type,jobs_asking,n_jobs,required_in,status,evidence,module_or_action,updated_at
+C01,Advanced SQL,tool,J001;J002,2,J001;J002,covered,,—,2026-11-27
+C02,dbt,tool,J001;J002,2,J001;J002,partial,EV-001,Module 1 (done),2026-12-08
+C03,Dimensional data modeling,knowledge,J001;J002,2,J001;J002,partial,,Module 2,2026-11-28
+C04,Python for data,tool,J001;J002,2,J001;J002,partial,,Module 3,2026-11-28
+C05,Git and CI for data,tool,J001;J002,2,J001;J002,partial,EV-001,Module 1 (done),2026-12-08
+C06,Cloud warehouse (Snowflake/BigQuery),tool,J001,1,,partial,,backlog,2026-11-24
+C07,Stakeholder communication,experience,J001,1,,covered,,—,2026-11-24
+C08,English C1,language,J001,1,J001,covered,,—,2026-11-24
+C09,Logistics domain,domain,J001,1,,gap,,backlog,2026-11-24
+C10,Orchestration (Airflow),tool,J002,1,J002,gap,,backlog (becomes a module if a 2nd job asks),2026-11-27
+C11,5+ years as analytics engineer,experience,J002,1,J002,gap,,backlog (no course closes it),2026-11-27
+C12,Healthcare data,domain,J002,1,,gap,,backlog,2026-11-27
+C13,Mentoring juniors,experience,J002,1,,partial,,backlog,2026-11-27

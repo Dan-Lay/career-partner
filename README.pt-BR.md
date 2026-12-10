@@ -91,6 +91,22 @@ Em uma conversa nova: "Quero planejar minha mudança de emprego", ou cole uma va
 
 Seus dados ficam numa pasta `career/` criada no primeiro uso. Essa pasta é sua e não faz parte deste repositório.
 
+## Exemplo de entrega
+
+O que a skill entrega? Veja [`examples/`](examples/README.md): a pasta `career/` completa de uma pessoa **fictícia** depois de três semanas de uso. Todos os dados são simulados, e os arquivos estão em inglês porque a pessoa do exemplo conversou em inglês. Para quem escreve em português, o conteúdo sai em português.
+
+A pasta traz perfil, duas análises de vaga, mapa de custo de vida, tracker, competências, plano de estudos e registro de evidências. Ela também mostra o ciclo completo: duas vagas pediam dbt, a pessoa construiu um projeto em dbt e uma das vagas passou de *seletiva P2* para **candidatar agora P1**.
+
+| Arquivo | O que mostra |
+|---|---|
+| [`profile.md`](examples/career/profile.md) | objetivo, trilhas, remuneração atual, mercados, evidências |
+| [`analyses/…northwind…`](examples/career/analyses/2026-11-24_northwind_analytics-engineer.md) | veredito, requisitos com aderência, nota por trilha, prontidão, salário vs cidade, gaps, perguntas ao recrutador |
+| [`market/cost_of_living_amsterdam-netherlands.md`](examples/career/market/cost_of_living_amsterdam-netherlands.md) | gasto mensal enxuto/alto, mínimo e confortável em bruto e líquido |
+| [`competencies.csv`](examples/career/competencies.csv) | o que as vagas pedem, somado entre todas |
+| [`study_plan.md`](examples/career/study_plan.md) | módulos nascidos dos gaps, cada um com um artefato |
+| [`evidence.md`](examples/career/evidence.md) | conceito × prática × link público |
+| [`job_tracker.csv`](examples/career/job_tracker.csv) | uma linha por vaga |
+
 ## Limitações
 
 - Impostos e custo de vida são simulações simplificadas (±5%). Valide com simulador oficial ou contador antes de negociar.
