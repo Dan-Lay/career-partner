@@ -1,0 +1,519 @@
+{
+ "schema_version": 1,
+ "diagram_type": "architecture",
+ "meta": {
+  "title": "career-partner — how the skill works",
+  "subtitle": "Skill by Daniel Frangetto (github.com/Dan-Lay) · MIT · diagram made with Archify",
+  "output": "career-partner-architecture.html",
+  "quality_profile": "showcase",
+  "feedback_links": false,
+  "legend": {
+   "entries": {
+    "external": {
+     "label": "You / web sources"
+    },
+    "backend": {
+     "label": "Skill flow"
+    },
+    "security": {
+     "label": "Rule / gate"
+    },
+    "database": {
+     "label": "Your records (career/)"
+    },
+    "frontend": {
+     "label": "What you get"
+    }
+   }
+  },
+  "views": [
+   {
+    "id": "v-job",
+    "label": "Job → verdict",
+    "focus": [
+     "you",
+     "web",
+     "fprofile",
+     "b",
+     "c",
+     "fcity",
+     "ftracker",
+     "rules",
+     "gate",
+     "overdict"
+    ],
+    "note": "Job searched across sites → fit + city cost → gate → verdict"
+   },
+   {
+    "id": "v-thesis",
+    "label": "Thesis: jobs → study plan",
+    "focus": [
+     "b",
+     "fcomp",
+     "d",
+     "fevid",
+     "oplan",
+     "e",
+     "ftracker"
+    ],
+    "note": "Requirements of every job → competencies → gaps → plan → evidence → readiness"
+   },
+   {
+    "id": "v-profile",
+    "label": "First use: profile",
+    "focus": [
+     "you",
+     "a",
+     "fprofile",
+     "opaths"
+    ],
+    "note": "CV first, short interview, 2–4 paths"
+   },
+   {
+    "id": "v-cost",
+    "label": "Cost of living",
+    "focus": [
+     "b",
+     "web",
+     "c",
+     "fcity",
+     "gate",
+     "overdict"
+    ],
+    "note": "One map per city, net monthly comparison"
+   }
+  ]
+ },
+ "layout": {
+  "mode": "auto"
+ },
+ "components": [
+  {
+   "id": "you",
+   "type": "external",
+   "label": "You",
+   "sublabel": "CV · job link · offer",
+   "explanation": "The person using the skill, in any language. Sends CV/LinkedIn, job postings (link, text, PDF), offers, and course completions.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    40,
+    300
+   ],
+   "icon": "person"
+  },
+  {
+   "id": "web",
+   "type": "external",
+   "label": "Web search",
+   "sublabel": "careers sites · job boards",
+   "explanation": "Employer careers sites and ATS (Greenhouse, Lever, Workday, Gupy), boards (Indeed, Glassdoor), pay-transparency reposts; plus cost of living, taxes and FX.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    40,
+    560
+   ]
+  },
+  {
+   "id": "a",
+   "type": "backend",
+   "label": "A · Profile interview",
+   "sublabel": "CV first · ≤4 fields/msg",
+   "explanation": "Extracts the CV, then asks only what is missing: goal and tracks, current pay and contract, markets, household and cost, evidence.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    250,
+    40
+   ]
+  },
+  {
+   "id": "b",
+   "type": "backend",
+   "label": "B · Job analysis",
+   "sublabel": "fit per track · readiness",
+   "explanation": "Same job searched across sites. Requirements and fit 0–5, contract type, salary with source, score 0–100 per track, readiness 0–5, verdict.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    250,
+    220
+   ]
+  },
+  {
+   "id": "c",
+   "type": "backend",
+   "label": "C · Cost of living",
+   "sublabel": "job's city · net monthly",
+   "explanation": "Lean and high monthly spend for the household, taxes, minimum and comfortable pay. Offer compared in equivalent net monthly pay. Map reused per city, redone after 6 months.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    250,
+    400
+   ]
+  },
+  {
+   "id": "d",
+   "type": "backend",
+   "label": "D · Gaps → study plan",
+   "sublabel": "≥2 jobs or P1 required",
+   "explanation": "Requirements from all jobs become competencies. A gap asked by 2+ jobs or required in a P1 job becomes a study module (knowledge) or an action (experience).",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    250,
+    580
+   ]
+  },
+  {
+   "id": "e",
+   "type": "backend",
+   "label": "E · Evidence",
+   "sublabel": "concept × practice × link",
+   "explanation": "A finished course or project is split into concept, practice and public link. Only practice moves competency status and job readiness.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    250,
+    760
+   ]
+  },
+  {
+   "id": "rules",
+   "type": "security",
+   "label": "Evidence rules 1–9",
+   "sublabel": "source+date · no invention",
+   "explanation": "Course is not readiness; exact authorship; formal time in role; corporate vs personal; package vs base; confidentiality; hiring-process AI rules; no invention; label evidence type.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    460,
+    130
+   ],
+   "icon": "security"
+  },
+  {
+   "id": "gate",
+   "type": "security",
+   "label": "Quality gate",
+   "sublabel": "6 pass/fail checks",
+   "explanation": "Before delivery: source and date on every number, nothing invented, rules applied, required fields, verdict on top, records consistent.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    460,
+    400
+   ],
+   "icon": "decision"
+  },
+  {
+   "id": "fprofile",
+   "type": "database",
+   "label": "profile.md",
+   "sublabel": "goals · pay · paths",
+   "explanation": "Single source for the person: goal, tracks, current pay, markets, household, evidence, chosen paths, own rules.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    670,
+    40
+   ]
+  },
+  {
+   "id": "ftracker",
+   "type": "database",
+   "label": "analyses/ + job_tracker",
+   "sublabel": "one row per job",
+   "explanation": "One analysis file per job and one tracker row with scores, readiness, verdict and priority.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    670,
+    220
+   ]
+  },
+  {
+   "id": "fcity",
+   "type": "database",
+   "label": "market/cost_of_living",
+   "sublabel": "one map per city",
+   "explanation": "Cost-of-living map per city with source and date on every line; minimum and comfortable gross and net.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    670,
+    400
+   ]
+  },
+  {
+   "id": "fcomp",
+   "type": "database",
+   "label": "competencies.csv",
+   "sublabel": "what the market asks",
+   "explanation": "Every requirement of every job, normalized; jobs asking, required in, status covered/partial/gap, evidence id.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    670,
+    580
+   ]
+  },
+  {
+   "id": "fevid",
+   "type": "database",
+   "label": "evidence.md + study_plan",
+   "sublabel": "modules · artifacts",
+   "explanation": "Study modules with the artifact each will produce; evidence log with concept, practice and link.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    670,
+    760
+   ]
+  },
+  {
+   "id": "opaths",
+   "type": "frontend",
+   "label": "Career paths",
+   "sublabel": "2–4 options, you pick",
+   "explanation": "Track × market × entry mode, with pay vs city minimum, viability, readiness, biggest gap and risk.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    880,
+    40
+   ]
+  },
+  {
+   "id": "overdict",
+   "type": "frontend",
+   "label": "Verdict",
+   "sublabel": "apply · develop · archive",
+   "explanation": "Opens every job reply: decision, priority P1–P3, 3 biggest gaps, next action, questions for the recruiter. Offers: accept, negotiate with a number, decline.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    880,
+    300
+   ]
+  },
+  {
+   "id": "oplan",
+   "type": "frontend",
+   "label": "Study plan",
+   "sublabel": "driven by real jobs",
+   "explanation": "Ordered modules and experience actions with target dates; reviewed every 5 new jobs and at the end of each module.",
+   "size": [
+    170,
+    62
+   ],
+   "pos": [
+    880,
+    760
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "id": "e0",
+   "from": "you",
+   "to": "a",
+   "label": "CV / goals",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e1",
+   "from": "a",
+   "to": "fprofile",
+   "label": "saves"
+  },
+  {
+   "id": "e2",
+   "from": "fprofile",
+   "to": "opaths",
+   "label": "paths"
+  },
+  {
+   "id": "e3",
+   "from": "you",
+   "to": "b",
+   "label": "job link / PDF",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e4",
+   "from": "web",
+   "to": "b",
+   "label": "same job, salary"
+  },
+  {
+   "id": "e5",
+   "from": "fprofile",
+   "to": "b",
+   "label": "reads"
+  },
+  {
+   "id": "e6",
+   "from": "b",
+   "to": "c",
+   "label": "job's city"
+  },
+  {
+   "id": "e7",
+   "from": "web",
+   "to": "c",
+   "label": "costs · taxes · FX"
+  },
+  {
+   "id": "e8",
+   "from": "c",
+   "to": "fcity",
+   "label": "map"
+  },
+  {
+   "id": "e9",
+   "from": "b",
+   "to": "ftracker",
+   "label": "scores"
+  },
+  {
+   "id": "e10",
+   "from": "b",
+   "to": "fcomp",
+   "label": "requirements",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e11",
+   "from": "c",
+   "to": "gate",
+   "label": "net vs minimum"
+  },
+  {
+   "id": "e12",
+   "from": "ftracker",
+   "to": "gate",
+   "label": "checks"
+  },
+  {
+   "id": "e13",
+   "from": "rules",
+   "to": "gate",
+   "label": "governs",
+   "variant": "security"
+  },
+  {
+   "id": "e14",
+   "from": "gate",
+   "to": "overdict",
+   "label": "verdict",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e15",
+   "from": "fcomp",
+   "to": "d",
+   "label": "gaps",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e16",
+   "from": "d",
+   "to": "fevid",
+   "label": "modules"
+  },
+  {
+   "id": "e17",
+   "from": "fevid",
+   "to": "oplan",
+   "label": "plan",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e18",
+   "from": "you",
+   "to": "e",
+   "label": "finished course"
+  },
+  {
+   "id": "e19",
+   "from": "e",
+   "to": "fevid",
+   "label": "logs"
+  },
+  {
+   "id": "e20",
+   "from": "e",
+   "to": "fcomp",
+   "label": "status + readiness ↑ (practice only)",
+   "variant": "emphasis"
+  }
+ ],
+ "cards": [
+  {
+   "dot": "cyan",
+   "title": "Thesis",
+   "items": [
+    "Job postings are the curriculum for the move",
+    "Requirements of every job feed competencies.csv",
+    "Gaps asked by 2+ jobs (or required in P1) become study modules",
+    "Only built and documented evidence raises readiness"
+   ]
+  },
+  {
+   "dot": "amber",
+   "title": "Triggers",
+   "items": [
+    "\"I want to change jobs\" → A",
+    "Job link, text or PDF → B (+C for the city)",
+    "\"How much do I need in X?\" / offer → C",
+    "\"What should I study?\" → D",
+    "\"I finished course X\" → E"
+   ]
+  },
+  {
+   "dot": "emerald",
+   "title": "Credits",
+   "items": [
+    "Skill: career-partner, MIT license",
+    "Created by Daniel Frangetto · github.com/Dan-Lay",
+    "Diagram: Archify · github.com/tt-a1i/archify",
+    "Works in any language; replies in yours"
+   ]
+  }
+ ]
+}
